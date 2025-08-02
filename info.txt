@@ -1,0 +1,26 @@
+Junie Ai for making more effitiency in writing the code and managing it.
+
+TECH - STACKS
+1. tailwindCSS 
+
+2. clerk => allow us to easily imprement subscription managment.
+
+3. shadcn/ui 
+
+4. vapi => voice agent for impl
+
+5. sentry => code breaks, fix it faster, allow us to find and solve the error in ous app
+
+
+================================***************************************====================
+first we have started the next project by npm create....
+->then deleted app and public folder completely
+->downloaded assets folder from video description 
+->Figma file is also there to understand entire project work flow
+
+-> In terminal -> npm i tw-animate-css
+
+->then downlaoded shadcn -> npx shadcn@latest init
+
+->
+->
